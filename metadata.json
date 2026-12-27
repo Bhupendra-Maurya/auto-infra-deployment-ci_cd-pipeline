@@ -1,0 +1,6 @@
+{
+  "name": "AWS CI/CD Pipeline",
+  "description": "Interactive AWS infrastructure deployment and CI/CD pipeline workbench featuring GitHub Actions, IAM OIDC federation, CloudFormation rollback, Amazon S3 static hosting, CloudWatch Logs, and a Terraform alternative.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
